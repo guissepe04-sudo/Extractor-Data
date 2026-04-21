@@ -1,0 +1,17 @@
+# Extractor de Log de Video — dependencias Python
+# Instalar con:  pip install -r requirements.txt
+
+# Procesamiento de video e imágenes
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# OCR
+pytesseract>=0.3.10
+
+# Datos y exportación
+pandas>=2.0.0
+openpyxl>=3.1.0       # requerido por pandas para escribir .xlsx
+
+# Gráficas
+matplotlib>=3.7.0
